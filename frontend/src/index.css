@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Sky-blue background for auth pages */
+.bg-sky-auth {
+  background: linear-gradient(180deg,#bde7ff 0%, #8fd3ff 100%);
+}
+
+/* chat bubble helpers */
+.msg-in {
+  @apply bg-white text-gray-800 rounded-2xl p-3 max-w-[70%] shadow;
+}
+.msg-out {
+  @apply bg-sky-100 text-gray-900 rounded-2xl p-3 max-w-[70%] shadow self-end;
+}

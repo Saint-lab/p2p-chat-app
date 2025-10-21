@@ -1,0 +1,26 @@
+# Laravel backend
+backend/vendor/
+backend/.env
+backend/.env.*
+backend/storage/*.key
+backend/public/storage
+backend/bootstrap/cache/
+backend/node_modules/
+
+# React frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.vite/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs and editors
+.idea/
+.vscode/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
